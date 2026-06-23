@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptPilot 隐私政策</title>
+  <style>
+    body {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.8;
+      color: #1f2937;
+      background: #ffffff;
+    }
+    h1, h2 {
+      color: #111827;
+    }
+    h1 {
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 12px;
+    }
+    p, li {
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>PromptPilot 隐私政策</h1>
+
+  <p>更新日期：2026年6月23日</p>
+
+  <p>
+    PromptPilot 是一款用于 AI 图片 / 视频提示词优化的 Chrome 浏览器插件。
+    我们重视用户隐私，并尽量减少对用户数据的访问和处理。
+  </p>
+
+  <h2>一、我们处理的数据</h2>
+  <p>PromptPilot 可能会在用户主动操作时处理以下数据：</p>
+  <ul>
+    <li>当前网页输入框内容：用于读取用户正在编辑的提示词，并在用户主动点击插入时写入当前网页输入框。</li>
+    <li>模板库数据：包括用户保存的提示词模板、模板名称、分类和编辑内容。</li>
+    <li>素材库数据：包括用户主动上传或导入的图片、视频、音频素材，以及素材名称、分类、缩略图和相关元数据。</li>
+    <li>历史记录：包括用户在插件中生成、编辑或保存的提示词记录。</li>
+  </ul>
+
+  <h2>二、数据用途</h2>
+  <p>
+    上述数据仅用于实现 PromptPilot 的核心功能，包括提示词优化、模板库管理、素材库管理、历史记录保存，
+    以及将用户主动选择的提示词或素材插入当前网页。
+  </p>
+
+  <h2>三、数据存储</h2>
+  <p>
+    PromptPilot 的模板库、素材库、历史记录和设置默认保存在用户本地浏览器中，
+    例如 chrome.storage.local 或 IndexedDB。
+    除非用户主动导入、导出或复制相关内容，PromptPilot 不会主动将这些数据上传到第三方服务器。
+  </p>
+
+  <h2>四、数据共享</h2>
+  <p>
+    PromptPilot 不会出售用户数据。
+    PromptPilot 不会将用户的模板库、素材库、历史记录或网页输入框内容主动共享给第三方。
+  </p>
+
+  <h2>五、网页访问说明</h2>
+  <p>
+    PromptPilot 需要在用户访问的网页中识别输入框，以实现读取当前输入框内容和插入提示词 / 素材的功能。
+    这些操作仅在用户主动使用插件时发生。
+    插件不会在用户未操作时主动收集网页内容，也不会追踪用户浏览历史。
+  </p>
+
+  <h2>六、素材库和模板库导入导出</h2>
+  <p>
+    用户可以主动导入或导出素材库、模板库备份文件。
+    导出的文件由用户自行保存和分享。
+    请用户注意，不要将包含敏感信息的素材库或模板库备份文件分享给不可信的人。
+  </p>
+
+  <h2>七、权限说明</h2>
+  <ul>
+    <li>storage：用于保存模板库、素材库、历史记录和设置。</li>
+    <li>sidePanel：用于在 Chrome 右侧边栏显示插件界面。</li>
+    <li>activeTab / tabs：用于识别用户当前正在使用的网页。</li>
+    <li>scripting：用于在当前网页中注入内容脚本，以识别输入框并执行用户主动触发的插入操作。</li>
+    <li>host permissions：用于支持在多个网页中识别输入框并插入用户选择的内容。</li>
+  </ul>
+
+  <h2>八、数据安全</h2>
+  <p>
+    PromptPilot 尽量将数据保存在用户本地浏览器中，并避免收集与功能无关的数据。
+  </p>
+
+  <h2>九、儿童隐私</h2>
+  <p>
+    PromptPilot 不面向儿童收集个人信息。
+    如果用户在使用过程中输入或上传内容，该内容由用户自行管理。
+  </p>
+
+  <h2>十、隐私政策更新</h2>
+  <p>
+    我们可能会根据功能变化更新本隐私政策。
+    更新后的隐私政策会通过本页面展示。
+  </p>
+
+  <h2>十一、联系方式</h2>
+  <p>
+    如果你对本隐私政策有任何问题，可以通过以下方式联系：
+    <br />
+    邮箱：735855263@qq.com
+  </p>
+</body>
+</html>
